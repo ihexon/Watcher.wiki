@@ -22,4 +22,9 @@ private boolean showVersion = true;
 
 **注意**：ControlOverrides类的内置参数列表用于覆盖[Control](https://github.com/ihexon/Watcher/blob/master/src/io/github/ihexon/utils/control/Control.java)内的预置参数列表。Control内的参数列表才是实际上真正产生作用的参数列表。所以ControlOverrides类最终作为参数传入初始化Control类。
 
+## 这不是多此一举吗
+
+不。
+
+考虑到从配置文件读取参数，增加一个ControlOverrides用于（未来）存储大量从配置文件读取到的字段与值，再初始化Control的逻辑很就很正常了。
 
