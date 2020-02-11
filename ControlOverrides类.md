@@ -1,3 +1,4 @@
+NOTE: Since release 2 , this Document marked with **outdate**, it will remove somedays
 > 这篇源码解析文档尽量做到废话少且通俗易懂，减少专业词汇的使用。
 
 ## 首先明确一个概念
